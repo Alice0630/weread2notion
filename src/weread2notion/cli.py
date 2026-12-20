@@ -46,7 +46,7 @@ weread = None
 load_dotenv()
 WEREAD_URL = "https://weread.qq.com/"
 WEREAD_GATEWAY_URL = "https://i.weread.qq.com/api/agent/gateway"
-WEREAD_SKILL_VERSION = "1.0.5"
+WEREAD_SKILL_VERSION = "1.0.7"
 NOTION_VERSION = "2026-03-11"
 BOOKMARK_CALLOUT_ICON = "〰️"
 NOTE_CALLOUT_ICON = "✍️"
@@ -273,7 +273,10 @@ class WeReadGatewayClient:
                 details += f"，Gateway 要求 {latest_version}"
             if upgrade_url:
                 details += f"，升级地址: {upgrade_url}"
-            raise WeReadSkillUpgradeError(f"微信读书 Skill 版本不匹配：{details}")
+            # upgrade_info is a non-blocking notice per WeRead SKILL.md: keep using the data.
+            if not getattr(WeReadGatewayClient, "_upgrade_warned", False):
+                WeReadGatewayClient._upgrade_warned = True
+                print(f"::warning::微信读书 Skill 有新版本：{details}")
         if data.get("errcode", 0) != 0:
             raise Exception(f"微信读书 Gateway 请求失败: {api_name}, errcode={data.get('errcode')}, response={data}")
         return data
