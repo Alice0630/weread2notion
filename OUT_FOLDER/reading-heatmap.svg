@@ -2,7 +2,7 @@
 <rect width="100%" height="100%" fill="#ffffff"/>
 <style>text{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;fill:#57606a}.title{font-size:16px;font-weight:600;fill:#24292f}.meta{font-size:12px}.label{font-size:10px}</style>
 <text class="title" x="8" y="21">2026 Reading Heatmap</text>
-<text class="meta" x="8" y="39">264 active days &#183; 281.1 hours</text>
+<text class="meta" x="8" y="39">265 active days &#183; 281.5 hours</text>
 <text class="label" x="8" y="78">Mon</text>
 <text class="label" x="8" y="106">Wed</text>
 <text class="label" x="8" y="134">Fri</text>
@@ -373,8 +373,8 @@
 <rect x="754" y="138" width="11" height="11" rx="2" fill="#c6e48b"><title>2026-12-19: 0.43 hours</title></rect>
 <rect x="768" y="54" width="11" height="11" rx="2" fill="#c6e48b"><title>2026-12-20: 0.54 hours</title></rect>
 <rect x="768" y="68" width="11" height="11" rx="2" fill="#c6e48b"><title>2026-12-21: 0.32 hours</title></rect>
-<rect x="768" y="82" width="11" height="11" rx="2" fill="#c6e48b"><title>2026-12-22: 0.29 hours</title></rect>
-<rect x="768" y="96" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-12-23: 0.00 hours</title></rect>
+<rect x="768" y="82" width="11" height="11" rx="2" fill="#c6e48b"><title>2026-12-22: 0.64 hours</title></rect>
+<rect x="768" y="96" width="11" height="11" rx="2" fill="#c6e48b"><title>2026-12-23: 0.05 hours</title></rect>
 <rect x="768" y="110" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-12-24: 0.00 hours</title></rect>
 <rect x="768" y="124" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-12-25: 0.00 hours</title></rect>
 <rect x="768" y="138" width="11" height="11" rx="2" fill="#ebedf0"><title>2026-12-26: 0.00 hours</title></rect>
