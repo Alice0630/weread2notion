@@ -2,7 +2,7 @@
 <rect width="100%" height="100%" fill="#ffffff"/>
 <style>text{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;fill:#57606a}.title{font-size:16px;font-weight:600;fill:#24292f}.meta{font-size:12px}.label{font-size:10px}</style>
 <text class="title" x="8" y="21">2027 Reading Heatmap</text>
-<text class="meta" x="8" y="39">0 active days &#183; 0.0 hours</text>
+<text class="meta" x="8" y="39">1 active days &#183; 0.1 hours</text>
 <text class="label" x="8" y="78">Mon</text>
 <text class="label" x="8" y="106">Wed</text>
 <text class="label" x="8" y="134">Fri</text>
@@ -19,7 +19,7 @@
 <text class="label" x="670" y="50">Nov</text>
 <text class="label" x="726" y="50">Dec</text>
 <rect x="54" y="124" width="11" height="11" rx="2" fill="#ebedf0"><title>2027-01-01: 0.00 hours</title></rect>
-<rect x="54" y="138" width="11" height="11" rx="2" fill="#ebedf0"><title>2027-01-02: 0.00 hours</title></rect>
+<rect x="54" y="138" width="11" height="11" rx="2" fill="#196127"><title>2027-01-02: 0.13 hours</title></rect>
 <rect x="68" y="54" width="11" height="11" rx="2" fill="#ebedf0"><title>2027-01-03: 0.00 hours</title></rect>
 <rect x="68" y="68" width="11" height="11" rx="2" fill="#ebedf0"><title>2027-01-04: 0.00 hours</title></rect>
 <rect x="68" y="82" width="11" height="11" rx="2" fill="#ebedf0"><title>2027-01-05: 0.00 hours</title></rect>
